@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <title>Pasar Hitu — Pencatatan Keuangan Pasar Rakyat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="root">
+    <div style="min-height:100vh;display:grid;place-items:center;font-family:'Plus Jakarta Sans',sans-serif;color:#8a8073">
+      <div style="text-align:center">
+        <div style="width:46px;height:46px;border:3px solid #e7e0d2;border-top-color:#059669;border-radius:50%;margin:0 auto 14px;animation:spin 1s linear infinite"></div>
+        Memuat Pasar Hitu…
+      </div>
+    </div>
+  </div>
+
+  <!-- Icons (lucide UMD) -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <!-- React + Babel (pinned) -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <!-- Data (plain JS) -->
+  <script src="data.js"></script>
+  <script src="supabaseClient.js"></script>
+  <script src="store.js"></script>
+
+  <!-- App modules (JSX) -->
+  <script type="text/babel" src="lib.jsx"></script>
+  <script type="text/babel" src="charts.jsx"></script>
+  <script type="text/babel" src="shell.jsx"></script>
+  <script type="text/babel" src="page_dashboard.jsx"></script>
+  <script type="text/babel" src="page_transaksi.jsx"></script>
+  <script type="text/babel" src="page_pedagang.jsx"></script>
+  <script type="text/babel" src="page_manajemen.jsx"></script>
+  <script type="text/babel" src="page_admin.jsx"></script>
+  <script type="text/babel" src="page_pungut.jsx"></script>
+  <script type="text/babel" src="page_laporan.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
