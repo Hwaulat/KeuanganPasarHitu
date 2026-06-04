@@ -1,0 +1,11 @@
+{
+  "name": "keuangan-pasar-hitu",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "live-server project --port=5173 --open=Pasar-hitu.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
